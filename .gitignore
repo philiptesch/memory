@@ -1,10 +1,5 @@
 
-*
-!.gitignore
-!project/
-!project/**
-project/node_modules/
-project/dist/
+
 
 # Logs
 logs
