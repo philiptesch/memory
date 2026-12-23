@@ -1,0 +1,52 @@
+
+*
+!.gitignore
+!project/
+!project/**
+project/node_modules/
+project/dist/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Abhängigkeiten (Dependencies)
+node_modules
+.pnp
+.pnp.js
+
+# Vite Build- & Cache-Ordner
+dist
+dist-ssr
+.vite/
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# TypeScript Cache
+*.tsbuildinfo
+
+# Umgebungsvariablen (Sicherheit!)
+.env
+.env.local
+.env.*.local
+*.local
+
+# Test-Coverage
+coverage
+
+# Editor- & Betriebssystem-Dateien
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
