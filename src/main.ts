@@ -10,10 +10,7 @@ async function loadMainPage() {
     if (homePage) {
 
        homePage.innerHTML = await fetchHtmlAsText("/src/templates/memory-home.html"); 
-
-       setTimeout(() => {
-         initMemoryHome();
-       }, 1000);
+        initMemoryHome();
       
     }
    
