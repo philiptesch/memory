@@ -1,4 +1,7 @@
-body {
-    height: 100vh;
-    background-color: navy;
-}
+@use './pages/memory-home.scss';
+@use './components/icon';
+@use './base/typography';
+
+*  {
+     margin: 0;
+ }

@@ -1,0 +1,121 @@
+@use '/src/styles/abstracts/variables' as var;
+@use '/src/styles/abstracts/mixins' as mx;
+
+main {
+        @include mx.flex-center;
+        background-color: var.$background-color-home-page;
+        height: 100vh;
+        position: relative;
+        overflow: hidden;
+
+
+
+        .background-controller{
+        position: absolute;
+        bottom: 0;
+        left: -15px;
+        width: 370px;   
+        }
+}
+
+
+
+.headline {
+
+    &_title {
+        @include mx.flex-start-and-direction;
+        gap: 15px;
+    }
+
+    & h3 {
+       white-space: nowrap; 
+       color: white;
+       font-size: clamp(var.$font-size-lg, 2vw, var.$font-size-2xl);
+       font-family: var.$font-secondary;
+       font-weight:  lighter;
+    }
+      & h1 {
+       white-space: nowrap; 
+       color: white;
+       font-size: clamp(var.$font-size-2xl, 5vw, var.$font-size-4xl);
+       font-family: var.$font-primary;
+       letter-spacing: -.035em;
+       margin-block-start: 0.07rem;
+       font-weight: 800;
+    }
+}
+
+
+
+.middle {
+@include mx.flex-center-and-direction;
+width: 100%;
+    .btn {
+    @include mx.flex-center;
+    width: fit-content;
+    padding: 20px 30px;
+    gap: 15px;
+    border: none;
+
+    
+
+    &_style {
+    background-color: #F0EA6E;   
+    font-size: clamp(var.$font-size-lg, 4vw, var.$font-size-2xl);
+    font-family: var.$font-secondary;
+    color: #303131;
+    font-weight: bolder;
+    letter-spacing: -0.035em;
+    transition: transform 200ms ease, background-color 200ms ease;
+
+    &:hover {
+     background-color: #fff989;   
+     transform: scale(1.15);
+     cursor: pointer;
+    }
+
+    .mdPlayIcon_style {
+        font-size: clamp(30px, 3vw, 45px);
+        font-weight: bolder;
+        transition: transform 200ms ease;
+
+       
+    }
+
+
+    .mdArrowIcon_style {
+    font-size: clamp(30px, 3vw, 40px);
+    font-weight: bolder;
+
+    }
+
+    .mdArrowIconHover_style {
+    display: none;
+
+    }
+
+     &:hover {
+        .mdPlayIcon_style {
+            transform: rotate(30deg);
+        }
+    }
+
+
+        &:hover {
+        .mdArrowIcon_style {
+            display: none;
+        }
+    }
+
+
+        &:hover {
+        .mdArrowIconHover_style {
+        display: none;
+        font-size: clamp(30px, 3vw, 40px);
+        font-weight: bolder;
+        display: block;
+        }
+    }
+    }
+}
+}
