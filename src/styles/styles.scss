@@ -1,7 +1,9 @@
 @use './pages/memory-home.scss';
+@use './pages/settings.scss';
 @use './components/icon';
 @use './base/typography';
 
 *  {
      margin: 0;
+     box-sizing: border-box;
  }
