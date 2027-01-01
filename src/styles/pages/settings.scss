@@ -25,7 +25,7 @@ section {
     grid-template-rows: auto 1fr 1fr;
     font-family: var.$font-secondary;
 
-    .setting_group_gameThenes {
+    .setting_group {
     border: none;
     margin-inline: 0;
     padding-block: 0;
@@ -35,7 +35,7 @@ section {
     &_headline {
     display: grid;
     grid-template-columns: auto auto;
-    column-gap: 15px;
+    column-gap: 5px;
     align-items: center;
     margin-bottom: 1.5rem;
     
@@ -45,7 +45,7 @@ section {
         padding-left: var.$settings-points-padding-left;
         display: grid;
         grid-template-rows: auto;
-        row-gap: 1.5rem;
+        row-gap: 1rem;
 
 
         label {
